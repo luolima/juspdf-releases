@@ -1,9 +1,9 @@
 {
-  "build": 101,
-  "commit": "00dc116",
+  "build": 102,
+  "commit": "e2dda26",
   "native": "a0325e269e2c",
   "bundleUrl": "https://github.com/luolima/juspdf-releases/releases/download/latest/bundle.zip",
-  "bundleSha256": "17e5d06acdb95b8c5d1124952b78063f71c93e4af26060deeb53decf210ab957",
+  "bundleSha256": "bd0dbc20fc825e4eac6ea1869caeb2fc0262356929e65d568c34614cae0b90c3",
   "apkUrl": "https://github.com/luolima/juspdf-releases/releases/download/latest/JusPDF.apk",
-  "apkSha256": "ccd6bcc1cfb48f0e69ffe313f840e6607afd531095bfe745b9d8eea3cf1f39df"
+  "apkSha256": "56b3d5946a43d26e3be55342321e416ba17b24c6801a5e41113ba258341c9b51"
 }
